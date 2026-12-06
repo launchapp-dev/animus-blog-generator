@@ -459,3 +459,8 @@ Edit `business-context.yaml` to change your brand voice, content pillars, or pub
 ## License
 
 MIT
+
+
+---
+
+Built and maintained by [Launchapp](https://launchapp.dev), a founder-led AI and software engineering company. We train AI, build with AI, and train teams to use it. Need help with [AI content pipelines](https://launchapp.dev/services/ai-agent-development)? [Talk to the founders](https://launchapp.dev/contact).
